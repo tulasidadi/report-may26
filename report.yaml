@@ -2,10 +2,10 @@ name: John Doe
 age: 30
 city: New York
 is_student: true
-grade:
+grade: 
   - subject: Math
-    grade: A
+    grade: C
   - subject: English
-    grade: A
+    grade: C
   - subject: Science
     grade: A+
